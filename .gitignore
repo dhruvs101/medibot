@@ -1,0 +1,10 @@
+.env
+vectorstore/db_faiss
+__pycache__/
+*.pyc
+
+# virtual environments
+medibot/
+venv/
+Lib/
+Scripts/
